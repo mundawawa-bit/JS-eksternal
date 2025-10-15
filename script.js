@@ -1,0 +1,11 @@
+document.getElementById("Satu").style.fontSize = "60px";            
+document.getElementById("Satu").style.color = "blue";   
+document.getElementById("Satu").style.textAlign = "center";             
+document.getElementById("Dua").style.backgroundColor = "violet";         
+document.getElementById("Tiga").style.margin = "20px";              
+document.getElementById("Empat").style.fontWeight = "bold";         
+document.getElementById("Lima").style.textDecoration = "underline"; 
+document.getElementById("Lima").style.lineHeight = "5";           
+document.getElementById("Lima").style.boxShadow = "gray";
+document.getElementById("Lima").style.border = "10px solid black"; 
+document.getElementById("Lima").style.padding = "10px";
